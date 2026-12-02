@@ -18,11 +18,19 @@ texture = ExtResource("2_ws3sl")
 offset = Vector2(0, 250)
 
 [node name="Lower1" type="CollisionShape2D" parent="." unique_id=261671426]
+<<<<<<< HEAD
 position = Vector2(0, 204)
 shape = SubResource("RectangleShape2D_s7wsd")
 
 [node name="Lower2" type="CollisionShape2D" parent="." unique_id=129078789]
 position = Vector2(0, 524.5)
+=======
+position = Vector2(0, 102)
+shape = SubResource("RectangleShape2D_s7wsd")
+
+[node name="Lower2" type="CollisionShape2D" parent="." unique_id=129078789]
+position = Vector2(0, 262)
+>>>>>>> d17dff113e84eb2d7ab2de18bbea374557b90d9d
 shape = SubResource("RectangleShape2D_s7rlf")
 
 [node name="Upper" type="Sprite2D" parent="." unique_id=1512169705]
@@ -32,11 +40,19 @@ texture = ExtResource("2_ws3sl")
 offset = Vector2(0, 250)
 
 [node name="Upper1" type="CollisionShape2D" parent="." unique_id=2128978138]
+<<<<<<< HEAD
 position = Vector2(0, -204)
 shape = SubResource("RectangleShape2D_s7wsd")
 
 [node name="Upper2" type="CollisionShape2D" parent="." unique_id=1401706875]
 position = Vector2(0, -524)
+=======
+position = Vector2(0, -102)
+shape = SubResource("RectangleShape2D_s7wsd")
+
+[node name="Upper2" type="CollisionShape2D" parent="." unique_id=1401706875]
+position = Vector2(0, -262)
+>>>>>>> d17dff113e84eb2d7ab2de18bbea374557b90d9d
 shape = SubResource("RectangleShape2D_s7rlf")
 
 [connection signal="body_entered" from="." to="." method="_on_body_entered"]
