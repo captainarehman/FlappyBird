@@ -46,12 +46,5 @@ func start_game():
 	$YellowFlappy.flap()
 	
 func _process(delta):
-	if game_running:
-		scroll += SCROLL_SPEED
-		#reset scroll
-		if scroll >= SCREEN_SIZE.x:
-			scroll = 0
-		#Move Ground
-		$Ground.position.x = -scroll 
 	pass
 	
