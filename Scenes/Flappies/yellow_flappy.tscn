@@ -1,0 +1,34 @@
+[gd_scene format=3 uid="uid://d3f6bvjyxqvqa"]
+
+[ext_resource type="Script" uid="uid://buq2iwy5x71ax" path="res://Scripts/FlappyScript.gd" id="1_sk87s"]
+[ext_resource type="Texture2D" uid="uid://bkhpxlvatltgb" path="res://Assets/Flappy/Yellow Flappy/yellowbird-downflap.png" id="2_i4o22"]
+[ext_resource type="Texture2D" uid="uid://bssgh2kwri8ml" path="res://Assets/Flappy/Yellow Flappy/yellowbird-midflap.png" id="3_rko1x"]
+[ext_resource type="Texture2D" uid="uid://bcvfvpg3fs2" path="res://Assets/Flappy/Yellow Flappy/yellowbird-upflap.png" id="4_o4nif"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_s7wsd"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_i4o22")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_rko1x")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_o4nif")
+}],
+"loop": 1,
+"name": &"YellowMoving",
+"speed": 5.0
+}]
+
+[node name="YellowFlappy" type="CharacterBody2D" unique_id=467361504]
+script = ExtResource("1_sk87s")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=990797604]
+sprite_frames = SubResource("SpriteFrames_s7wsd")
+animation = &"YellowMoving"
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="." unique_id=1302348011]
+position = Vector2(0, -12)
+polygon = PackedVector2Array(0, 0, 7, 0, 7, 2, 9, 2, 9, 4, 11, 4, 11, 6, 13, 6, 13, 12, 15, 12, 17, 14, 17, 16, 15, 20, 13, 20, 13, 22, 3, 22, 3, 24, -7, 24, -7, 22, -15, 22, -15, 20, -17, 20, -17, 14, -15, 14, -15, 8, -13, 8, -13, 6, -11, 6, -11, 4, -9, 4, -9, 2, -5, 2, -5, 0)
