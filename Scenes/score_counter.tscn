@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://d4cy6s0pxidm8"]
+
+[ext_resource type="Script" uid="uid://cvdputa440vph" path="res://Scripts/score_counter.gd" id="1_0v310"]
+
+[node name="ScoreCounter" type="HBoxContainer" unique_id=935902597]
+anchors_preset = 10
+anchor_right = 1.0
+grow_horizontal = 2
+theme_override_constants/separation = 0
+alignment = 2
+script = ExtResource("1_0v310")
