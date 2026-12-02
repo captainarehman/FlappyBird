@@ -96,7 +96,7 @@ func check_top():
 func stop_game():
 	$PipeTimer.stop()
 	$YellowFlappy.flying = false
-	$Ground/Parallax2D.autoscroll = Vector2.ZERO 
+	$Ground/Parallax2D.autoscroll = Vector2(0, 0)
 func bird_hit():
 	$YellowFlappy.falling = true
 	stop_game()
