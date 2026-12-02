@@ -1,7 +1,21 @@
 [gd_scene format=3 uid="uid://cq8uh4ic32t2j"]
 
+[ext_resource type="Script" uid="uid://cboyn5fst0laf" path="res://Scripts/ground.gd" id="1_oltiy"]
+[ext_resource type="Texture2D" uid="uid://urmv036t5aaj" path="res://Assets/Game Assets/base.png" id="2_02qk3"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_s38ia"]
+size = Vector2(673, 110)
+
 [node name="Ground" type="Area2D" unique_id=450160821]
+script = ExtResource("1_oltiy")
 
 [node name="Grass (Ground)" type="Sprite2D" parent="." unique_id=1132872636]
+position = Vector2(336, 594)
+scale = Vector2(2, 1)
+texture = ExtResource("2_02qk3")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=947374468]
+position = Vector2(337.5, 595)
+shape = SubResource("RectangleShape2D_s38ia")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
