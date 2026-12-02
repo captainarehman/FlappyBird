@@ -16,7 +16,6 @@ shape = SubResource("RectangleShape2D_s38ia")
 [node name="Parallax2D" type="Parallax2D" parent="." unique_id=1679648529]
 scroll_scale = Vector2(0.2, 0.2)
 repeat_size = Vector2(376, 0)
-autoscroll = Vector2(-100, 0)
 repeat_times = 3
 
 [node name="Grass (Ground)" type="Sprite2D" parent="Parallax2D" unique_id=1132872636]
