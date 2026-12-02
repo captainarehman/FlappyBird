@@ -30,6 +30,9 @@ func new_game():
 	game_over = false
 	score = 0
 	scroll = 0
+	$CanvasLayer/ScoreCounter.set_score(score)
+	#Declarations Above
+	
 	for pipe in Pipes:
 		pipe.queue_free()
 	Pipes.clear()
@@ -80,9 +83,14 @@ func generate_pipes():
 		randi_range(GAP_MARGIN, play_height - GAP_MARGIN)
 	)
 	pipe.hit.connect(bird_hit)
+	pipe.scored.connect(scored)
 	add_child(pipe)
 	Pipes.append(pipe)
 
+func scored():
+	score += 1
+	$CanvasLayer/ScoreCounter.set_score(score)
+	
 #Checks if the bird goes up
 func check_top():
 	if $YellowFlappy.position.y < TOP_LIMIT:
