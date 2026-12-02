@@ -9,6 +9,9 @@ size = Vector2(104, 48)
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_s7rlf"]
 size = Vector2(96, 592)
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_0cvp5"]
+size = Vector2(20.5, 220)
+
 [node name="Pipes" type="Area2D" unique_id=390021181]
 script = ExtResource("1_7ktcp")
 
@@ -38,5 +41,11 @@ shape = SubResource("RectangleShape2D_s7wsd")
 [node name="Upper2" type="CollisionShape2D" parent="." unique_id=1401706875]
 position = Vector2(0, -454)
 shape = SubResource("RectangleShape2D_s7rlf")
+
+[node name="Score_Checker" type="Area2D" parent="." unique_id=162233438]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Score_Checker" unique_id=1220873432]
+position = Vector2(62.75, -1)
+shape = SubResource("RectangleShape2D_0cvp5")
 
 [connection signal="body_entered" from="." to="." method="_on_body_entered"]
