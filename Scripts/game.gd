@@ -53,6 +53,7 @@ func start_game():
 	$YellowFlappy.flying = true
 	$YellowFlappy.flap()
 	$PipeTimer.start() #Initial Pipe Timer
+	$Ground/Parallax2D.autoscroll = Vector2(-SCROLL_SPEED * 60, 0)
 	
 func _process(delta):
 	if game_running:
@@ -95,6 +96,12 @@ func check_top():
 func stop_game():
 	$PipeTimer.stop()
 	$YellowFlappy.flying = false
+	$Ground/Parallax2D.autoscroll = Vector2.ZERO 
 func bird_hit():
-	pass
+	$YellowFlappy.falling = true
+	stop_game()
+
+func _on_ground_hit():
+	$YellowFlappy.falling = false
+	stop_game()
 	
