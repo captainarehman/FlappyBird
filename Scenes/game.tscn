@@ -21,6 +21,7 @@ texture = ExtResource("1_ebmjs")
 position = Vector2(70, 341)
 
 [node name="Ground" parent="." unique_id=450160821 instance=ExtResource("4_3dryh")]
+z_index = 1
 
 [node name="PipeTimer" type="Timer" parent="." unique_id=1449149287]
 wait_time = 1.5
