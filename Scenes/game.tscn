@@ -2,10 +2,13 @@
 
 [ext_resource type="Texture2D" uid="uid://cu1cklok7jwl1" path="res://Assets/Game Assets/background-day.png" id="1_ebmjs"]
 [ext_resource type="Script" uid="uid://d0frcc4t6dv32" path="res://Scripts/game.gd" id="1_wrm1d"]
+[ext_resource type="PackedScene" uid="uid://cyr7xkeiiuime" path="res://Scenes/pipes.tscn" id="2_wowpa"]
 [ext_resource type="PackedScene" uid="uid://d3f6bvjyxqvqa" path="res://Scenes/Flappies/yellow_flappy.tscn" id="3_3dryh"]
+[ext_resource type="PackedScene" uid="uid://cq8uh4ic32t2j" path="res://Scenes/ground.tscn" id="4_3dryh"]
 
 [node name="Game" type="Node2D" unique_id=2007620336]
 script = ExtResource("1_wrm1d")
+pipes = ExtResource("2_wowpa")
 
 [node name="Parallax2D" type="Parallax2D" parent="." unique_id=1476195751]
 
@@ -16,3 +19,10 @@ texture = ExtResource("1_ebmjs")
 
 [node name="YellowFlappy" parent="." unique_id=467361504 instance=ExtResource("3_3dryh")]
 position = Vector2(70, 341)
+
+[node name="Ground" parent="." unique_id=450160821 instance=ExtResource("4_3dryh")]
+
+[node name="PipeTimer" type="Timer" parent="." unique_id=1449149287]
+wait_time = 1.5
+
+[connection signal="timeout" from="PipeTimer" to="." method="_on_pipe_timer_timeout"]
