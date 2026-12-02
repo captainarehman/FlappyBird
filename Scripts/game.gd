@@ -29,6 +29,8 @@ func new_game():
 	game_over = false
 	score = 0
 	scroll = 0
+	for pipe in Pipes:
+		pipe.queue_free()
 	Pipes.clear()
 	#generate initial pipes
 	generate_pipes()
@@ -37,7 +39,6 @@ func new_game():
 func _input(event: InputEvent):
 	if game_over == false:
 		if event is InputEventMouseButton:
-			print("click received, game_over=", game_over, " running=", game_running)
 			if event.button_index == MOUSE_BUTTON_LEFT and event.pressed:
 				if game_running == false:
 					start_game()
@@ -53,8 +54,9 @@ func start_game():
 	$PipeTimer.start() #Initial Pipe Timer
 	
 func _process(delta):
-	for pipe in Pipes:
-		pipe.position.x -= SCROLL_SPEED
+	if game_running:
+		for pipe in Pipes:
+			pipe.position.x -= SCROLL_SPEED
 	pass
 	
 
