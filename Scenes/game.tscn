@@ -6,15 +6,9 @@
 [ext_resource type="PackedScene" uid="uid://d3f6bvjyxqvqa" path="res://Scenes/Flappies/yellow_flappy.tscn" id="3_3dryh"]
 [ext_resource type="PackedScene" uid="uid://cq8uh4ic32t2j" path="res://Scenes/ground.tscn" id="4_3dryh"]
 
-[sub_resource type="SegmentShape2D" id="SegmentShape2D_s7wsd"]
-
 [node name="Game" type="Node2D" unique_id=2007620336]
 script = ExtResource("1_wrm1d")
 pipes = ExtResource("2_wowpa")
-
-[node name="Camera2D" type="Camera2D" parent="." unique_id=1355288134]
-position = Vector2(188.99998, 325)
-scale = Vector2(1.415, 1.42)
 
 [node name="Parallax2D" type="Parallax2D" parent="." unique_id=1476195751]
 scale = Vector2(1.415, 1.42)
@@ -35,9 +29,5 @@ position = Vector2(8, -23)
 [node name="PipeTimer" type="Timer" parent="." unique_id=1449149287]
 wait_time = 1.2999999999999998
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=673697774]
-position = Vector2(0, 70)
-scale = Vector2(7.855, 2)
-shape = SubResource("SegmentShape2D_s7wsd")
-
+[connection signal="hit" from="Ground" to="." method="_on_ground_hit"]
 [connection signal="timeout" from="PipeTimer" to="." method="_on_pipe_timer_timeout"]
