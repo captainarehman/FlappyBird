@@ -1,6 +1,16 @@
 [gd_scene format=3 uid="uid://d4cy6s0pxidm8"]
 
 [ext_resource type="Script" uid="uid://cvdputa440vph" path="res://Scripts/score_counter.gd" id="1_0v310"]
+[ext_resource type="Texture2D" uid="uid://dyrygcq14am0j" path="res://Assets/Numbers_Score/0.png" id="2_aciun"]
+[ext_resource type="Texture2D" uid="uid://h83fqnnfaiqb" path="res://Assets/Numbers_Score/1.png" id="3_kejq4"]
+[ext_resource type="Texture2D" uid="uid://egwcwwtssbtg" path="res://Assets/Numbers_Score/2.png" id="4_1q70h"]
+[ext_resource type="Texture2D" uid="uid://c73aykqw2ffa1" path="res://Assets/Numbers_Score/3.png" id="5_va8k7"]
+[ext_resource type="Texture2D" uid="uid://d1q37kso45ca5" path="res://Assets/Numbers_Score/4.png" id="6_pme3g"]
+[ext_resource type="Texture2D" uid="uid://clirhtavr8fv" path="res://Assets/Numbers_Score/5.png" id="7_l01ok"]
+[ext_resource type="Texture2D" uid="uid://dqimrr6wkni6g" path="res://Assets/Numbers_Score/6.png" id="8_1os8p"]
+[ext_resource type="Texture2D" uid="uid://ccdmpf5wxb2mg" path="res://Assets/Numbers_Score/7.png" id="9_v103w"]
+[ext_resource type="Texture2D" uid="uid://n7met7lcbgha" path="res://Assets/Numbers_Score/8.png" id="10_m1uxk"]
+[ext_resource type="Texture2D" uid="uid://d2vcap8wesoa" path="res://Assets/Numbers_Score/9.png" id="11_sa0xm"]
 
 [node name="ScoreCounter" type="HBoxContainer" unique_id=935902597]
 anchors_preset = 10
@@ -9,3 +19,4 @@ grow_horizontal = 2
 theme_override_constants/separation = 0
 alignment = 2
 script = ExtResource("1_0v310")
+digit_textures = Array[Texture2D]([ExtResource("2_aciun"), ExtResource("3_kejq4"), ExtResource("4_1q70h"), ExtResource("5_va8k7"), ExtResource("6_pme3g"), ExtResource("7_l01ok"), ExtResource("8_1os8p"), ExtResource("9_v103w"), ExtResource("10_m1uxk"), ExtResource("11_sa0xm")])
