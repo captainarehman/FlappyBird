@@ -14,27 +14,27 @@ script = ExtResource("1_7ktcp")
 
 [node name="Lower" type="Sprite2D" parent="." unique_id=1410415459]
 texture = ExtResource("2_ws3sl")
-offset = Vector2(0, 380)
+offset = Vector2(0, 300)
 
 [node name="Lower1" type="CollisionShape2D" parent="." unique_id=261671426]
-position = Vector2(0, 232)
+position = Vector2(0, 152)
 shape = SubResource("RectangleShape2D_s7wsd")
 
 [node name="Lower2" type="CollisionShape2D" parent="." unique_id=129078789]
-position = Vector2(0, 392)
+position = Vector2(0, 312)
 shape = SubResource("RectangleShape2D_s7rlf")
 
 [node name="Upper" type="Sprite2D" parent="." unique_id=1512169705]
 rotation = 3.1415927
 texture = ExtResource("2_ws3sl")
-offset = Vector2(0, 380)
+offset = Vector2(0, 300)
 
 [node name="Upper1" type="CollisionShape2D" parent="." unique_id=2128978138]
-position = Vector2(0, -232)
+position = Vector2(0, -152)
 shape = SubResource("RectangleShape2D_s7wsd")
 
 [node name="Upper2" type="CollisionShape2D" parent="." unique_id=1401706875]
-position = Vector2(0, -392)
+position = Vector2(0, -312)
 shape = SubResource("RectangleShape2D_s7rlf")
 
 [connection signal="body_entered" from="." to="." method="_on_body_entered"]
