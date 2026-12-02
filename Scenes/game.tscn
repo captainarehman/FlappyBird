@@ -1,12 +1,18 @@
 [gd_scene format=3 uid="uid://cydnuemv6fcxu"]
 
 [ext_resource type="Texture2D" uid="uid://cu1cklok7jwl1" path="res://Assets/Game Assets/background-day.png" id="1_ebmjs"]
+[ext_resource type="Script" uid="uid://d0frcc4t6dv32" path="res://Scripts/game.gd" id="1_wrm1d"]
+[ext_resource type="PackedScene" uid="uid://d3f6bvjyxqvqa" path="res://Scenes/Flappies/yellow_flappy.tscn" id="3_3dryh"]
 
 [node name="Game" type="Node2D" unique_id=2007620336]
+script = ExtResource("1_wrm1d")
 
 [node name="Parallax2D" type="Parallax2D" parent="." unique_id=1476195751]
 
 [node name="Sprite2D" type="Sprite2D" parent="Parallax2D" unique_id=739258302]
-position = Vector2(188.00002, 325.5)
-scale = Vector2(1.3055556, 1.2714844)
+position = Vector2(188.00002, 311)
+scale = Vector2(1.3055556, 1.2148438)
 texture = ExtResource("1_ebmjs")
+
+[node name="YellowFlappy" parent="." unique_id=467361504 instance=ExtResource("3_3dryh")]
+position = Vector2(70, 341)
