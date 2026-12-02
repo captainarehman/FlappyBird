@@ -5,6 +5,7 @@
 [ext_resource type="PackedScene" uid="uid://cyr7xkeiiuime" path="res://Scenes/pipes.tscn" id="2_wowpa"]
 [ext_resource type="PackedScene" uid="uid://d3f6bvjyxqvqa" path="res://Scenes/Flappies/yellow_flappy.tscn" id="3_3dryh"]
 [ext_resource type="PackedScene" uid="uid://cq8uh4ic32t2j" path="res://Scenes/ground.tscn" id="4_3dryh"]
+[ext_resource type="PackedScene" uid="uid://d4cy6s0pxidm8" path="res://Scenes/score_counter.tscn" id="6_i6g32"]
 
 [node name="Game" type="Node2D" unique_id=2007620336]
 script = ExtResource("1_wrm1d")
@@ -28,6 +29,17 @@ position = Vector2(8, -23)
 
 [node name="PipeTimer" type="Timer" parent="." unique_id=1449149287]
 wait_time = 1.2999999999999998
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=830107918]
+
+[node name="ScoreCounter" parent="CanvasLayer" unique_id=935902597 instance=ExtResource("6_i6g32")]
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = 0.2749939
+offset_top = 20.0
+offset_right = 0.2749939
+offset_bottom = 20.0
 
 [connection signal="hit" from="Ground" to="." method="_on_ground_hit"]
 [connection signal="timeout" from="PipeTimer" to="." method="_on_pipe_timer_timeout"]
