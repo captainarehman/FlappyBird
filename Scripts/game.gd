@@ -12,8 +12,9 @@ const SCROLL_SPEED : int = 4
 var SCREEN_SIZE : Vector2i
 var ground_height : int
 var Pipes : Array
-const PIPE_DELAY : int = 100
-const PIPE_RANGE : int = 200
+const PIPE_DELAY : int = 100 #Just the pipes delay.
+const PIPE_RANGE : int = 200 #Distance between pipes
+const GAP_MARGIN : int = 150 #Parameter, since the pipes were going pretty off..
 
 #Main Body
 
@@ -45,6 +46,7 @@ func _input(event: InputEvent):
 				else:
 					if $YellowFlappy.flying:
 						$YellowFlappy.flap()
+						check_top()
 	
 func start_game():
 	print("start_game called")
@@ -56,8 +58,11 @@ func start_game():
 func _process(delta):
 	if game_running:
 		for pipe in Pipes:
-			pipe.position.x -= SCROLL_SPEED
-	pass
+			pipe.position.x -= SCROLL_SPEED * 60 * delta
+		#Frees the back pipes from the queue basically.
+		#P.S AHHHHHHHHHHH MY BRAINS FRYING DUDE T-T
+		while Pipes.size() > 0 and Pipes[0].position.x < -PIPE_DELAY:
+			Pipes.pop_front().queue_free()
 	
 
 #Pipes Timer
@@ -66,13 +71,30 @@ func _on_pipe_timer_timeout():
 	
 #Pipe Func
 func generate_pipes():
+	var play_height : int = SCREEN_SIZE.y - ground_height #For clarity
 	var pipe = pipes.instantiate()
-	pipe.position.x = SCREEN_SIZE.x + PIPE_DELAY
-	pipe.position.y = (SCREEN_SIZE.y - ground_height) / 2 + randi_range(-PIPE_RANGE, PIPE_RANGE)
+	#Used Vector, since x and y type was kinda buggin me
+	pipe.position = Vector2(
+		SCREEN_SIZE.x + PIPE_DELAY,
+		randi_range(GAP_MARGIN, play_height - GAP_MARGIN)
+	)
 	pipe.hit.connect(bird_hit)
 	add_child(pipe)
 	Pipes.append(pipe)
-	
+
+#Checks if the bird goes up
+func check_top():
+	if $YellowFlappy.position.y < 0:
+		$PipeTimer.stop()
+		$YellowFlappy.falling = true
+		stop_game()
+		game_running = false
+		game_over = true
+
+#Stops game.
+func stop_game():
+	$PipeTimer.stop()
+	$YellowFlappy.flying = false
 func bird_hit():
 	pass
 	
