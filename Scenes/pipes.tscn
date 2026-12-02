@@ -49,3 +49,4 @@ position = Vector2(62.75, -1)
 shape = SubResource("RectangleShape2D_0cvp5")
 
 [connection signal="body_entered" from="." to="." method="_on_body_entered"]
+[connection signal="body_entered" from="Score_Checker" to="." method="_on_score_checker_body_entered"]
