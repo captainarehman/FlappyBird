@@ -4,18 +4,25 @@
 [ext_resource type="Texture2D" uid="uid://urmv036t5aaj" path="res://Assets/Game Assets/base.png" id="2_02qk3"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_s38ia"]
-size = Vector2(673, 110)
+size = Vector2(385, 120)
 
 [node name="Ground" type="Area2D" unique_id=450160821]
 script = ExtResource("1_oltiy")
 
-[node name="Grass (Ground)" type="Sprite2D" parent="." unique_id=1132872636]
-position = Vector2(336, 594)
-scale = Vector2(2, 1)
-texture = ExtResource("2_02qk3")
-
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=947374468]
-position = Vector2(337.5, 595)
+position = Vector2(185.5, 589)
 shape = SubResource("RectangleShape2D_s38ia")
+
+[node name="Parallax2D" type="Parallax2D" parent="." unique_id=1679648529]
+scroll_scale = Vector2(0.2, 0.2)
+repeat_size = Vector2(376, 0)
+autoscroll = Vector2(-100, 0)
+repeat_times = 3
+
+[node name="Grass (Ground)" type="Sprite2D" parent="Parallax2D" unique_id=1132872636]
+texture_filter = 1
+position = Vector2(167, 601)
+scale = Vector2(1.201, 1.238)
+texture = ExtResource("2_02qk3")
 
 [connection signal="body_entered" from="." to="." method="_on_body_entered"]
