@@ -94,6 +94,8 @@ func check_top():
 
 #Stops game.
 func stop_game():
+	game_running = false
+	game_over = true
 	$PipeTimer.stop()
 	$YellowFlappy.flying = false
 	$Ground/Parallax2D.autoscroll = Vector2(0, 0)
