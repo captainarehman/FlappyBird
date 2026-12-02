@@ -1,6 +1,5 @@
 #Declarations
 extends CharacterBody2D
-@onready var animated_sprite: AnimatedSprite2D = $AnimatedSprite2D
 
 #Declared Variables
 const GRAVITY: int = 1000
@@ -23,21 +22,21 @@ func reset(): #reset func
 #Main process of the bird, 60 FPS. 
 func _physics_process(delta):
 	if flying or falling:
-		velocity.y = GRAVITY * delta
+		velocity.y += GRAVITY * delta
 		
 		if velocity.y > MAX_VEL:
 			velocity.y = MAX_VEL
 		
 		if flying:
 			set_rotation(deg_to_rad(velocity.y*0.05))
-			animated_sprite.play()
+			$AnimatedSprite2D.play()
 		elif falling:
 			set_rotation(PI/2)
-			animated_sprite.stop()
+			$AnimatedSprite2D.stop()
 		
 		move_and_collide(velocity * delta)
 	else:
-		animated_sprite.stop()
+		$AnimatedSprite2D.stop()
 
 #Flap Function
 func flap():
