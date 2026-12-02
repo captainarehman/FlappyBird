@@ -15,7 +15,7 @@ var Pipes : Array
 const PIPE_DELAY : int = 100 #Just the pipes delay.
 const PIPE_RANGE : int = 200 #Distance between pipes
 const GAP_MARGIN : int = 150 #Parameter, since the pipes were going pretty off..
-
+const TOP_LIMIT : int = 0
 #Main Body
 
 func _ready():
@@ -46,8 +46,7 @@ func _input(event: InputEvent):
 				else:
 					if $YellowFlappy.flying:
 						$YellowFlappy.flap()
-						check_top()
-	
+						
 func start_game():
 	print("start_game called")
 	game_running = true
@@ -63,6 +62,7 @@ func _process(delta):
 		#P.S AHHHHHHHHHHH MY BRAINS FRYING DUDE T-T
 		while Pipes.size() > 0 and Pipes[0].position.x < -PIPE_DELAY:
 			Pipes.pop_front().queue_free()
+		check_top() 
 	
 
 #Pipes Timer
@@ -84,7 +84,7 @@ func generate_pipes():
 
 #Checks if the bird goes up
 func check_top():
-	if $YellowFlappy.position.y < 0:
+	if $YellowFlappy.position.y < TOP_LIMIT:
 		$PipeTimer.stop()
 		$YellowFlappy.falling = true
 		stop_game()
