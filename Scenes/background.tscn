@@ -1,0 +1,62 @@
+[gd_scene format=3 uid="uid://d16uqicv3qxeb"]
+
+[ext_resource type="Texture2D" uid="uid://cv46a4rgab0k" path="res://Assets/Game Assets/BGday/BGDay-Background.png" id="1_sn1xx"]
+[ext_resource type="Texture2D" uid="uid://dyq80fyl1ouww" path="res://Assets/Game Assets/BGday/BGDay-Grass.png" id="2_rymcx"]
+[ext_resource type="Texture2D" uid="uid://imre3d0t3xhg" path="res://Assets/Game Assets/BGday/BGDay-Cities.png" id="3_42s4r"]
+[ext_resource type="Texture2D" uid="uid://bx02ni4e03gcf" path="res://Assets/Game Assets/BGday/BGDay-GhostCities.png" id="4_kopta"]
+[ext_resource type="Texture2D" uid="uid://db3ddarwt3w2j" path="res://Assets/Game Assets/BGday/BGDay-Clouds.png" id="5_wi0l6"]
+[ext_resource type="Texture2D" uid="uid://igf8auaqji7p" path="res://Assets/Game Assets/BGday/BGDay-CloudsBack.png" id="6_b4xn0"]
+
+[node name="Background" type="Node2D" unique_id=365956806]
+z_index = -2
+position = Vector2(188, 324.865)
+scale = Vector2(1.31, 1.27)
+
+[node name="Background" type="Sprite2D" parent="." unique_id=1885469846]
+scale = Vector2(0.99999994, 0.99999994)
+texture = ExtResource("1_sn1xx")
+
+[node name="Clouds" type="Parallax2D" parent="." unique_id=777343876]
+scroll_scale = Vector2(0.1, 0.1)
+repeat_size = Vector2(376, 0)
+
+[node name="CloudsLayer" type="Sprite2D" parent="Clouds" unique_id=1893183535]
+z_index = -1
+z_as_relative = false
+texture = ExtResource("5_wi0l6")
+
+[node name="UpperClouds" type="Parallax2D" parent="." unique_id=599034475]
+z_index = 1
+scroll_scale = Vector2(0.05, 0.05)
+repeat_size = Vector2(376, 0)
+
+[node name="UpperCloudsLayer" type="Sprite2D" parent="UpperClouds" unique_id=2025220835]
+z_index = -1
+texture = ExtResource("6_b4xn0")
+
+[node name="GhostCities" type="Parallax2D" parent="." unique_id=1572259924]
+z_index = 2
+scale = Vector2(0.99999994, 0.99999994)
+scroll_scale = Vector2(0.15, 0.15)
+repeat_size = Vector2(376, 0)
+
+[node name="GhostCitiesLayer" type="Sprite2D" parent="GhostCities" unique_id=807521192]
+texture = ExtResource("4_kopta")
+
+[node name="Cities" type="Parallax2D" parent="." unique_id=2071871099]
+z_index = 2
+scale = Vector2(0.99999994, 0.99999994)
+scroll_scale = Vector2(0.15, 0.15)
+repeat_size = Vector2(376, 0)
+
+[node name="CitiesLayer" type="Sprite2D" parent="Cities" unique_id=1793757872]
+texture = ExtResource("3_42s4r")
+
+[node name="Grass" type="Parallax2D" parent="." unique_id=2126744346]
+z_index = 2
+scale = Vector2(0.99999994, 0.99999994)
+scroll_scale = Vector2(0.2, 0.2)
+repeat_size = Vector2(376, 0)
+
+[node name="GrassLayer" type="Sprite2D" parent="Grass" unique_id=932450427]
+texture = ExtResource("2_rymcx")
