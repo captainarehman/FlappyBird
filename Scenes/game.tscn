@@ -25,7 +25,7 @@ position = Vector2(70, 341)
 
 [node name="Ground" parent="." unique_id=450160821 instance=ExtResource("4_3dryh")]
 z_index = 1
-position = Vector2(8, -23)
+position = Vector2(8, -20)
 
 [node name="PipeTimer" type="Timer" parent="." unique_id=1449149287]
 wait_time = 1.2999999999999998
