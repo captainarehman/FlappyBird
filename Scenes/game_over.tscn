@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://32etiab3wbhg"]
+
+[node name="GameOver" type="CanvasLayer" unique_id=1887841682]
+
+[node name="RestartButton" type="Button" parent="." unique_id=1054839558]
+offset_right = 8.0
+offset_bottom = 8.0
