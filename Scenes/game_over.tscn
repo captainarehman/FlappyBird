@@ -1,9 +1,9 @@
 [gd_scene format=3 uid="uid://32etiab3wbhg"]
 
+[ext_resource type="Script" uid="uid://kw65n5b1vwuj" path="res://Scripts/game_over.gd" id="1_eoghk"]
 [ext_resource type="Texture2D" uid="uid://cxu51mjuvyipw" path="res://Assets/Game Assets/Restart_Button-Sprite1.png" id="1_ojehl"]
 [ext_resource type="Texture2D" uid="uid://cqul4qbap0s28" path="res://Assets/Game Assets/Restart_Button-Sprite2.png" id="2_8fo1c"]
 [ext_resource type="Texture2D" uid="uid://c8vl06ofba6db" path="res://Assets/Game Assets/gameover.png" id="3_ek8ke"]
-[ext_resource type="Script" uid="uid://c2eiqg84db6ik" path="res://Scripts/sprite_2d.gd" id="4_eoghk"]
 
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_i2yjh"]
 texture = ExtResource("1_ojehl")
@@ -18,6 +18,7 @@ texture = ExtResource("2_8fo1c")
 texture = ExtResource("1_ojehl")
 
 [node name="GameOver" type="CanvasLayer" unique_id=1887841682]
+script = ExtResource("1_eoghk")
 
 [node name="RestartButton" type="Button" parent="." unique_id=1054839558]
 offset_left = 75.0
@@ -33,6 +34,6 @@ theme_override_styles/hover_pressed = SubResource("StyleBoxTexture_eoghk")
 position = Vector2(188, 95)
 scale = Vector2(1.85, 1.85)
 texture = ExtResource("3_ek8ke")
-script = ExtResource("4_eoghk")
 
+[connection signal="pressed" from="RestartButton" to="." method="_on_restart_button_pressed"]
 [connection signal="pressed" from="RestartButton" to="Sprite2D" method="_on_restart_button_pressed"]
