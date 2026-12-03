@@ -30,6 +30,7 @@ func new_game():
 	game_over = false
 	score = 0
 	scroll = 0
+	$GameOver.hide()
 	$CanvasLayer/ScoreCounter.set_score(score)
 	#Declarations Above
 	
@@ -102,11 +103,14 @@ func check_top():
 
 #Stops game.
 func stop_game():
+	
 	game_running = false
 	game_over = true
 	$PipeTimer.stop()
 	$YellowFlappy.flying = false
+	$GameOver.show()
 	$Ground/Parallax2D.autoscroll = Vector2(0, 0)
+
 func bird_hit():
 	$YellowFlappy.falling = true
 	stop_game()
@@ -114,4 +118,4 @@ func bird_hit():
 func _on_ground_hit():
 	$YellowFlappy.falling = false
 	stop_game()
-	
+	new_game()
