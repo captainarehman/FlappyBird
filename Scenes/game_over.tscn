@@ -1,7 +1,28 @@
 [gd_scene format=3 uid="uid://32etiab3wbhg"]
 
+[ext_resource type="Texture2D" uid="uid://cxu51mjuvyipw" path="res://Assets/Game Assets/Restart_Button-Sprite1.png" id="1_ojehl"]
+[ext_resource type="Texture2D" uid="uid://cqul4qbap0s28" path="res://Assets/Game Assets/Restart_Button-Sprite2.png" id="2_8fo1c"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_i2yjh"]
+texture = ExtResource("1_ojehl")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_8fo1c"]
+texture = ExtResource("1_ojehl")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_ek8ke"]
+texture = ExtResource("2_8fo1c")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_eoghk"]
+texture = ExtResource("1_ojehl")
+
 [node name="GameOver" type="CanvasLayer" unique_id=1887841682]
 
 [node name="RestartButton" type="Button" parent="." unique_id=1054839558]
-offset_right = 8.0
-offset_bottom = 8.0
+offset_left = 75.0
+offset_top = 390.0
+offset_right = 305.0
+offset_bottom = 480.0
+theme_override_styles/normal = SubResource("StyleBoxTexture_i2yjh")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_8fo1c")
+theme_override_styles/hover = SubResource("StyleBoxTexture_ek8ke")
+theme_override_styles/hover_pressed = SubResource("StyleBoxTexture_eoghk")
