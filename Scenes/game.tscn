@@ -41,7 +41,5 @@ offset_top = 20.0
 offset_right = 0.2749939
 offset_bottom = 20.0
 
-[node name="ScoreFont" type="Sprite2D" parent="CanvasLayer" unique_id=1380561004]
-
 [connection signal="hit" from="Ground" to="." method="_on_ground_hit"]
 [connection signal="timeout" from="PipeTimer" to="." method="_on_pipe_timer_timeout"]
