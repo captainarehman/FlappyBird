@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://d3f6bvjyxqvqa"]
 
-[ext_resource type="Script" uid="uid://buq2iwy5x71ax" path="res://Scripts/YellowFlappyScript.gd" id="1_sk87s"]
+[ext_resource type="Script" uid="uid://buq2iwy5x71ax" path="res://Scripts/bird.gd" id="1_sk87s"]
 [ext_resource type="Texture2D" uid="uid://bkhpxlvatltgb" path="res://Assets/Flappy/Yellow Flappy/yellowbird-downflap.png" id="2_i4o22"]
 [ext_resource type="Texture2D" uid="uid://bssgh2kwri8ml" path="res://Assets/Flappy/Yellow Flappy/yellowbird-midflap.png" id="3_rko1x"]
 [ext_resource type="Texture2D" uid="uid://bcvfvpg3fs2" path="res://Assets/Flappy/Yellow Flappy/yellowbird-upflap.png" id="4_o4nif"]

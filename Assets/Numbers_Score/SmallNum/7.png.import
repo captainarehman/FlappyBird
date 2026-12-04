@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dk3pq6migjjph"
-path="res://.godot/imported/3.png-1b5baa7c5c3757d0dbe8e3d82a64c559.ctex"
+uid="uid://12ekif8hd7jh"
+path="res://.godot/imported/7.png-52ad0ea93c9154e9d100a4cf86e17b11.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Assets/Game Assets/Other Elements/SmallNum/3.png"
-dest_files=["res://.godot/imported/3.png-1b5baa7c5c3757d0dbe8e3d82a64c559.ctex"]
+source_file="res://Assets/Numbers_Score/SmallNum/7.png"
+dest_files=["res://.godot/imported/7.png-52ad0ea93c9154e9d100a4cf86e17b11.ctex"]
 
 [params]
 

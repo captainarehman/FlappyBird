@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://b7accc4oxs3k8"
-path="res://.godot/imported/4.png-fb425823ac1500024675d872f7c5425d.ctex"
+path="res://.godot/imported/4.png-56127a9d18a4eaef5f4ed7aac449d534.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Assets/Game Assets/Other Elements/SmallNum/4.png"
-dest_files=["res://.godot/imported/4.png-fb425823ac1500024675d872f7c5425d.ctex"]
+source_file="res://Assets/Numbers_Score/SmallNum/4.png"
+dest_files=["res://.godot/imported/4.png-56127a9d18a4eaef5f4ed7aac449d534.ctex"]
 
 [params]
 
