@@ -8,6 +8,7 @@
 [ext_resource type="PackedScene" uid="uid://d4cy6s0pxidm8" path="res://Scenes/score_counter.tscn" id="6_i6g32"]
 [ext_resource type="PackedScene" uid="uid://32etiab3wbhg" path="res://Scenes/game_over.tscn" id="7_1l0tm"]
 [ext_resource type="PackedScene" uid="uid://d16uqicv3qxeb" path="res://Scenes/background.tscn" id="8_v158k"]
+[ext_resource type="PackedScene" uid="uid://dyh12cbeep644" path="res://Scenes/game_start.tscn" id="9_h4fw4"]
 
 [node name="Game" type="Node2D" unique_id=2007620336]
 script = ExtResource("1_wrm1d")
@@ -49,6 +50,8 @@ offset_bottom = 20.0
 visible = false
 
 [node name="Background" parent="." unique_id=365956806 instance=ExtResource("8_v158k")]
+
+[node name="GameStart" parent="." unique_id=348065771 instance=ExtResource("9_h4fw4")]
 
 [connection signal="hit" from="Ground" to="." method="_on_ground_hit"]
 [connection signal="timeout" from="PipeTimer" to="." method="_on_pipe_timer_timeout"]
