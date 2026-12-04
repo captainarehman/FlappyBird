@@ -28,29 +28,35 @@ animations = [{
 }]
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_s7wsd"]
+radius = 12.905146
+height = 41.947666
 
 [node name="YellowFlappy" type="CharacterBody2D" unique_id=467361504]
 script = ExtResource("1_sk87s")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=990797604]
+scale = Vector2(1.2, 1.2)
 sprite_frames = SubResource("SpriteFrames_s7wsd")
 animation = &"YellowMoving"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=73792993]
-rotation = 4.7787113
+rotation = 4.7000976
 shape = SubResource("CapsuleShape2D_s7wsd")
 
 [node name="flap" type="AudioStreamPlayer" parent="." unique_id=2114944463]
 stream = ExtResource("5_i4o22")
 volume_db = -1.0
 max_polyphony = 2
+bus = &"Flap"
 
 [node name="die" type="AudioStreamPlayer" parent="." unique_id=1561692691]
 stream = ExtResource("6_rko1x")
+bus = &"Die"
 
 [node name="HitPipes" type="AudioStreamPlayer" parent="." unique_id=1987749158]
 stream = ExtResource("7_o4nif")
 volume_db = -5.0
+bus = &"HitPipes"
 
 [node name="Score" type="AudioStreamPlayer" parent="." unique_id=909987967]
 stream = ExtResource("8_mui2h")
