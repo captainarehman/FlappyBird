@@ -41,5 +41,6 @@ func _physics_process(delta):
 #Flap Function
 func flap():
 	velocity.y = FLAP_SPEED
+	$flap.play()
 	
 	

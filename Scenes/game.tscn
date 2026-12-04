@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://cydnuemv6fcxu"]
 
-[ext_resource type="Texture2D" uid="uid://cu1cklok7jwl1" path="res://Assets/Game Assets/background-day.png" id="1_ebmjs"]
+[ext_resource type="Texture2D" path="res://Assets/Game Assets/background-day.png" id="1_ebmjs"]
 [ext_resource type="Script" uid="uid://d0frcc4t6dv32" path="res://Scripts/game.gd" id="1_wrm1d"]
 [ext_resource type="PackedScene" uid="uid://cyr7xkeiiuime" path="res://Scenes/pipes.tscn" id="2_wowpa"]
 [ext_resource type="PackedScene" uid="uid://d3f6bvjyxqvqa" path="res://Scenes/Flappies/yellow_flappy.tscn" id="3_3dryh"]

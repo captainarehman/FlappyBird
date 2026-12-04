@@ -112,21 +112,27 @@ func check_top():
 
 #Stops game.
 func stop_game():
+	if game_over:
+		return
 	game_running = false
 	game_over = true
 	$PipeTimer.stop()
 	$YellowFlappy.flying = false
+	$YellowFlappy/die.play()
 	$GameOver.show()
 	$Background.process_mode = Node.PROCESS_MODE_DISABLED
 	$Ground/Parallax2D.autoscroll = Vector2(0, 0)
 	$CanvasLayer/ScoreCounter.hide() 
 	
 func bird_hit():
+	if game_over:
+		return
 	$YellowFlappy.falling = true
 	stop_game()
 
 func _on_ground_hit():
 	$YellowFlappy.falling = false
+	
 	stop_game()
 
 
