@@ -12,6 +12,7 @@ const SCROLL_SPEED : int = 4
 var SCREEN_SIZE : Vector2i
 var ground_height : int
 var Pipes : Array
+var died_at : int = 0
 const PIPE_DELAY : int = 100 #Just the pipes delay.
 const PIPE_RANGE : int = 200 #Distance between pipes
 const GAP_MARGIN : int = 150 #Parameter, since the pipes were going pretty off..
@@ -26,6 +27,8 @@ func _ready():
 #New Game Func
 func new_game():
 	#reset var
+	get_tree().paused = false
+	$Pause_Resume/PauseButton.hide()
 	game_running = false
 	game_over = false
 	score = 0
@@ -45,7 +48,7 @@ func new_game():
 	$YellowFlappy.reset()
 	$YellowFlappy.hide()
 	
-func _input(event: InputEvent):
+func _unhandled_input(event: InputEvent):
 	if game_over == false:
 		if event.is_action_pressed("Flap"):
 			if game_running == false:
@@ -54,11 +57,12 @@ func _input(event: InputEvent):
 				if $YellowFlappy.flying:
 					$YellowFlappy.flap()
 	elif game_over == true:
-		if event is InputEventKey and event.is_action_pressed("Flap"):
+		if event is InputEventKey and event.is_action_pressed("Flap") and Time.get_ticks_msec() - died_at > 500:
 			new_game()
 
 
 func start_game():
+	$Pause_Resume/PauseButton.show()
 	$GameStart.hide()
 	game_running = true
 	$YellowFlappy.flying = true
@@ -115,6 +119,7 @@ func check_top():
 func stop_game():
 	if game_over:
 		return
+	$Pause_Resume/PauseButton.hide()
 	game_running = false
 	game_over = true
 	$PipeTimer.stop()
@@ -124,6 +129,7 @@ func stop_game():
 	$Background.process_mode = Node.PROCESS_MODE_DISABLED
 	$Ground/Parallax2D.autoscroll = Vector2(0, 0)
 	$CanvasLayer/ScoreCounter.hide() 
+	died_at = Time.get_ticks_msec()
 	
 func bird_hit():
 	if game_over:

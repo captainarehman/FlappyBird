@@ -10,10 +10,11 @@
 
 [node name="PauseButton" type="TextureButton" parent="." unique_id=1021217067]
 process_mode = 3
-offset_left = 1178.0
-offset_top = -37.0
-offset_right = 1218.0
-offset_bottom = 3.0
+offset_left = 5.0
+offset_top = 5.0
+offset_right = 125.0
+offset_bottom = 125.0
+scale = Vector2(3, 3)
 focus_mode = 0
 script = ExtResource("1_d2aer")
 pause_normal = ExtResource("2_tegif")

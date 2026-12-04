@@ -9,6 +9,7 @@
 [ext_resource type="PackedScene" uid="uid://d16uqicv3qxeb" path="res://Scenes/background.tscn" id="8_v158k"]
 [ext_resource type="PackedScene" uid="uid://dyh12cbeep644" path="res://Scenes/game_start.tscn" id="9_h4fw4"]
 [ext_resource type="AudioStream" uid="uid://ckdct42lnbbel" path="res://Assets/Game Assets/Sound/BGMusic.mp3" id="9_ldgsr"]
+[ext_resource type="PackedScene" uid="uid://d0402sw4dymhx" path="res://Scenes/pause_resume.tscn" id="10_ldgsr"]
 
 [node name="Game" type="Node2D" unique_id=2007620336]
 script = ExtResource("1_wrm1d")
@@ -52,6 +53,8 @@ volume_db = -12.0
 autoplay = true
 bus = &"BGMusic"
 parameters/looping = true
+
+[node name="Pause_Resume" parent="." unique_id=1372429152 instance=ExtResource("10_ldgsr")]
 
 [connection signal="hit" from="Ground" to="." method="_on_ground_hit"]
 [connection signal="timeout" from="PipeTimer" to="." method="_on_pipe_timer_timeout"]
