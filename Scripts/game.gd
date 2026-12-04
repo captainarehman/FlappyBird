@@ -99,6 +99,7 @@ func generate_pipes():
 
 func scored():
 	score += 1
+	$YellowFlappy/Score.play()
 	$CanvasLayer/ScoreCounter.set_score(score)
 	
 #Checks if the bird goes up
