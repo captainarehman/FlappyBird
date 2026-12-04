@@ -46,6 +46,7 @@ offset_right = 0.2749939
 offset_bottom = 20.0
 
 [node name="GameOver" parent="." unique_id=1887841682 instance=ExtResource("7_1l0tm")]
+visible = false
 
 [node name="Background" parent="." unique_id=365956806 instance=ExtResource("8_v158k")]
 

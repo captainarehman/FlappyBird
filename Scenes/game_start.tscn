@@ -1,0 +1,39 @@
+[gd_scene format=3 uid="uid://dyh12cbeep644"]
+
+[ext_resource type="Script" uid="uid://kw65n5b1vwuj" path="res://Scripts/game_over.gd" id="1_k0t7x"]
+[ext_resource type="Texture2D" uid="uid://cxu51mjuvyipw" path="res://Assets/Game Assets/Restart_Button-Sprite1.png" id="2_m7e4r"]
+[ext_resource type="Texture2D" uid="uid://cqul4qbap0s28" path="res://Assets/Game Assets/Restart_Button-Sprite2.png" id="3_6qh2r"]
+[ext_resource type="Texture2D" uid="uid://c8vl06ofba6db" path="res://Assets/Game Assets/gameover.png" id="4_ysh18"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_i2yjh"]
+texture = ExtResource("2_m7e4r")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_8fo1c"]
+texture = ExtResource("2_m7e4r")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_ek8ke"]
+texture = ExtResource("3_6qh2r")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_eoghk"]
+texture = ExtResource("2_m7e4r")
+
+[node name="GameStart" type="CanvasLayer" unique_id=1887841682]
+script = ExtResource("1_k0t7x")
+
+[node name="StartButton" type="Button" parent="." unique_id=1054839558]
+offset_left = 75.0
+offset_top = 390.0
+offset_right = 295.0
+offset_bottom = 470.0
+theme_override_styles/normal = SubResource("StyleBoxTexture_i2yjh")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_8fo1c")
+theme_override_styles/hover = SubResource("StyleBoxTexture_ek8ke")
+theme_override_styles/hover_pressed = SubResource("StyleBoxTexture_eoghk")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=70724967]
+position = Vector2(188, 95)
+scale = Vector2(1.85, 1.85)
+texture = ExtResource("4_ysh18")
+
+[connection signal="pressed" from="StartButton" to="." method="_on_restart_button_pressed"]
+[connection signal="pressed" from="StartButton" to="Sprite2D" method="_on_restart_button_pressed"]
