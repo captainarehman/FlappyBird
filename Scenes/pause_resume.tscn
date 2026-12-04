@@ -1,0 +1,24 @@
+[gd_scene format=3 uid="uid://d0402sw4dymhx"]
+
+[ext_resource type="Script" uid="uid://8o861sfo3vvp" path="res://Scripts/pause_button.gd" id="1_d2aer"]
+[ext_resource type="Texture2D" uid="uid://b2b2hh365asdj" path="res://Assets/Game Assets/Other Elements/Pause-Button 1.png" id="2_tegif"]
+[ext_resource type="Texture2D" uid="uid://bmjspdyxexlcn" path="res://Assets/Game Assets/Other Elements/Pause-Button 2.png" id="3_fuv6u"]
+[ext_resource type="Texture2D" uid="uid://dxtpgnk8tf1er" path="res://Assets/Game Assets/Other Elements/Resume-Button1.png" id="4_fhnea"]
+[ext_resource type="Texture2D" uid="uid://c263vv41nsvdq" path="res://Assets/Game Assets/Other Elements/Resume-Button2.png" id="5_u5l5w"]
+
+[node name="Pause_Resume" type="CanvasLayer" unique_id=1372429152]
+
+[node name="PauseButton" type="TextureButton" parent="." unique_id=1021217067]
+process_mode = 3
+offset_left = 1178.0
+offset_top = -37.0
+offset_right = 1218.0
+offset_bottom = 3.0
+focus_mode = 0
+script = ExtResource("1_d2aer")
+pause_normal = ExtResource("2_tegif")
+pause_hover = ExtResource("3_fuv6u")
+pause_pressed = ExtResource("4_fhnea")
+resume_normal = ExtResource("4_fhnea")
+resume_hover = ExtResource("5_u5l5w")
+resume_pressed = ExtResource("2_tegif")
