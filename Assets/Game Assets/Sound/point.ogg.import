@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://dnxnaixkka8ji"
+path="res://.godot/imported/point.ogg-e177ace93916d12b04ff9d47865c0cb1.oggvorbisstr"
+
+[deps]
+
+source_file="res://Assets/Game Assets/Sound/point.ogg"
+dest_files=["res://.godot/imported/point.ogg-e177ace93916d12b04ff9d47865c0cb1.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4
