@@ -26,6 +26,7 @@ scale = Vector2(1.85, 1.85)
 texture = ExtResource("2_oveg5")
 
 [node name="Button" type="Button" parent="." unique_id=1064936239]
+visible = false
 offset_left = -40.0
 offset_top = -10.0
 offset_right = 30.0

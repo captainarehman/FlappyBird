@@ -125,6 +125,7 @@ func stop_game():
 	$PipeTimer.stop()
 	$YellowFlappy.flying = false
 	$YellowFlappy/die.play()
+	$GameOver.show_results(score)
 	$GameOver.show()
 	$Background.process_mode = Node.PROCESS_MODE_DISABLED
 	$Ground/Parallax2D.autoscroll = Vector2(0, 0)

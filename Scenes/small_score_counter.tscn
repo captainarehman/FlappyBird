@@ -1,0 +1,25 @@
+[gd_scene format=3 uid="uid://1sskdyq856xh"]
+
+[ext_resource type="Script" uid="uid://cvdputa440vph" path="res://Scripts/score_counter.gd" id="1_xegj5"]
+[ext_resource type="Texture2D" uid="uid://dvc15ayxudoxg" path="res://Assets/Game Assets/Other Elements/SmallNum/0.png" id="2_xegj5"]
+[ext_resource type="Texture2D" uid="uid://bx07gcsoebflk" path="res://Assets/Game Assets/Other Elements/SmallNum/1.png" id="3_8afif"]
+[ext_resource type="Texture2D" uid="uid://qen2q2b1nsjl" path="res://Assets/Game Assets/Other Elements/SmallNum/2.png" id="4_b2kxk"]
+[ext_resource type="Texture2D" uid="uid://dk3pq6migjjph" path="res://Assets/Game Assets/Other Elements/SmallNum/3.png" id="5_nhear"]
+[ext_resource type="Texture2D" uid="uid://b7accc4oxs3k8" path="res://Assets/Game Assets/Other Elements/SmallNum/4.png" id="6_v32c5"]
+[ext_resource type="Texture2D" uid="uid://cuv112csue5of" path="res://Assets/Game Assets/Other Elements/SmallNum/5.png" id="7_dhcyv"]
+[ext_resource type="Texture2D" uid="uid://db17r1haqfqg8" path="res://Assets/Game Assets/Other Elements/SmallNum/6.png" id="8_3wq2w"]
+[ext_resource type="Texture2D" uid="uid://12ekif8hd7jh" path="res://Assets/Game Assets/Other Elements/SmallNum/7.png" id="9_aoa3e"]
+[ext_resource type="Texture2D" uid="uid://bgni2vbe6rqu5" path="res://Assets/Game Assets/Other Elements/SmallNum/8.png" id="10_hqypd"]
+[ext_resource type="Texture2D" uid="uid://i4inyqil6mdc" path="res://Assets/Game Assets/Other Elements/SmallNum/9.png" id="11_qg70i"]
+
+[node name="ScoreCounter" type="Control" unique_id=650351223]
+layout_mode = 3
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_xegj5")
+digit_textures = Array[Texture2D]([ExtResource("2_xegj5"), ExtResource("3_8afif"), ExtResource("4_b2kxk"), ExtResource("5_nhear"), ExtResource("6_v32c5"), ExtResource("7_dhcyv"), ExtResource("8_3wq2w"), ExtResource("9_aoa3e"), ExtResource("10_hqypd"), ExtResource("11_qg70i")])
