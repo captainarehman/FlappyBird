@@ -31,6 +31,7 @@ func new_game():
 	score = 0
 	scroll = 0
 	$GameOver.hide()
+	$GameStart.show()
 	$Background.process_mode = Node.PROCESS_MODE_INHERIT
 	$CanvasLayer/ScoreCounter.set_score(score)
 	$CanvasLayer/ScoreCounter.hide()
@@ -42,6 +43,7 @@ func new_game():
 	#generate initial pipes
 	generate_pipes()
 	$YellowFlappy.reset()
+	$YellowFlappy.hide()
 	
 func _input(event: InputEvent):
 	if game_over == false:
@@ -57,9 +59,10 @@ func _input(event: InputEvent):
 
 
 func start_game():
-	print("start_game called")
+	$GameStart.hide()
 	game_running = true
 	$YellowFlappy.flying = true
+	$YellowFlappy.show()
 	$YellowFlappy.flap()
 	$PipeTimer.start() #Initial Pipe Timer
 	$Ground/Parallax2D.autoscroll = Vector2(-SCROLL_SPEED * 60, 0)
