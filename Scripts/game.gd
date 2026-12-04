@@ -127,6 +127,7 @@ func stop_game():
 func bird_hit():
 	if game_over:
 		return
+	$YellowFlappy/HitPipes.play()
 	$YellowFlappy.falling = true
 	stop_game()
 
