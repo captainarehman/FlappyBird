@@ -6,6 +6,7 @@
 [ext_resource type="Texture2D" uid="uid://bcvfvpg3fs2" path="res://Assets/Flappy/Yellow Flappy/yellowbird-upflap.png" id="4_o4nif"]
 [ext_resource type="AudioStream" uid="uid://c4xs2sctg4fib" path="res://Assets/Game Assets/Sound/wing.ogg" id="5_i4o22"]
 [ext_resource type="AudioStream" uid="uid://dltiiwis7a040" path="res://Assets/Game Assets/Sound/die.ogg" id="6_rko1x"]
+[ext_resource type="AudioStream" uid="uid://dn7vbubalgfa" path="res://Assets/Game Assets/Sound/hit.ogg" id="7_o4nif"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_s7wsd"]
 animations = [{
@@ -43,3 +44,6 @@ max_polyphony = 2
 
 [node name="die" type="AudioStreamPlayer" parent="." unique_id=1561692691]
 stream = ExtResource("6_rko1x")
+
+[node name="HitPipes" type="AudioStreamPlayer" parent="." unique_id=1987749158]
+stream = ExtResource("7_o4nif")
