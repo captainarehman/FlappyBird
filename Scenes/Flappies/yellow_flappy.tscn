@@ -8,6 +8,7 @@
 [ext_resource type="AudioStream" uid="uid://dltiiwis7a040" path="res://Assets/Game Assets/Sound/die.ogg" id="6_rko1x"]
 [ext_resource type="AudioStream" uid="uid://dn7vbubalgfa" path="res://Assets/Game Assets/Sound/hit.ogg" id="7_o4nif"]
 [ext_resource type="AudioStream" uid="uid://dnxnaixkka8ji" path="res://Assets/Game Assets/Sound/point.ogg" id="8_mui2h"]
+[ext_resource type="AudioStream" uid="uid://bclv1etd5iaap" path="res://Assets/Game Assets/Sound/swoosh.ogg" id="9_2bvxc"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_s7wsd"]
 animations = [{
@@ -41,6 +42,7 @@ shape = SubResource("CapsuleShape2D_s7wsd")
 
 [node name="flap" type="AudioStreamPlayer" parent="." unique_id=2114944463]
 stream = ExtResource("5_i4o22")
+volume_db = -1.0
 max_polyphony = 2
 
 [node name="die" type="AudioStreamPlayer" parent="." unique_id=1561692691]
@@ -48,7 +50,11 @@ stream = ExtResource("6_rko1x")
 
 [node name="HitPipes" type="AudioStreamPlayer" parent="." unique_id=1987749158]
 stream = ExtResource("7_o4nif")
+volume_db = -5.0
 
 [node name="Score" type="AudioStreamPlayer" parent="." unique_id=909987967]
 stream = ExtResource("8_mui2h")
-volume_db = -2.0
+volume_db = -10.0
+
+[node name="OnGroundHit" type="AudioStreamPlayer" parent="." unique_id=1012712734]
+stream = ExtResource("9_2bvxc")
