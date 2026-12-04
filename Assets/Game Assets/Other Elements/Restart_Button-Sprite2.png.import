@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cxu51mjuvyipw"
-path="res://.godot/imported/Restart_Button-Sprite1.png-98736ac1474a9fe94db8bfa26e9a6fc2.ctex"
+uid="uid://cqul4qbap0s28"
+path="res://.godot/imported/Restart_Button-Sprite2.png-6506d6f9fbb759adb22ab54f69633a44.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Assets/Game Assets/Restart_Button-Sprite1.png"
-dest_files=["res://.godot/imported/Restart_Button-Sprite1.png-98736ac1474a9fe94db8bfa26e9a6fc2.ctex"]
+source_file="res://Assets/Game Assets/Other Elements/Restart_Button-Sprite2.png"
+dest_files=["res://.godot/imported/Restart_Button-Sprite2.png-6506d6f9fbb759adb22ab54f69633a44.ctex"]
 
 [params]
 

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dbpn0p6axidv7"
-path="res://.godot/imported/background-night.png-8f79c1ba0f42dab85bfbbaef78547c13.ctex"
+uid="uid://c8vl06ofba6db"
+path="res://.godot/imported/gameover.png-8ae3717975250234bee275dbae4bbb1a.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Assets/Game Assets/background-night.png"
-dest_files=["res://.godot/imported/background-night.png-8f79c1ba0f42dab85bfbbaef78547c13.ctex"]
+source_file="res://Assets/Game Assets/Other Elements/gameover.png"
+dest_files=["res://.godot/imported/gameover.png-8ae3717975250234bee275dbae4bbb1a.ctex"]
 
 [params]
 

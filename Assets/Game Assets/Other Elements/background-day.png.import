@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://b71k7v15k1wc8"
-path="res://.godot/imported/BGDay-Clouds.png-1d9d9ed53eb59292c46e844fc36b2c64.ctex"
+uid="uid://cu1cklok7jwl1"
+path="res://.godot/imported/background-day.png-304df5444d251e0d0a077472fbdd9c21.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Assets/Game Assets/BGDay-Clouds.png"
-dest_files=["res://.godot/imported/BGDay-Clouds.png-1d9d9ed53eb59292c46e844fc36b2c64.ctex"]
+source_file="res://Assets/Game Assets/Other Elements/background-day.png"
+dest_files=["res://.godot/imported/background-day.png-304df5444d251e0d0a077472fbdd9c21.ctex"]
 
 [params]
 
