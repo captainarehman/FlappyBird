@@ -31,7 +31,9 @@ func new_game():
 	score = 0
 	scroll = 0
 	$GameOver.hide()
+	$Background.process_mode = Node.PROCESS_MODE_INHERIT
 	$CanvasLayer/ScoreCounter.set_score(score)
+	$CanvasLayer/ScoreCounter.hide()
 	#Declarations Above
 	
 	for pipe in Pipes:
@@ -43,14 +45,17 @@ func new_game():
 	
 func _input(event: InputEvent):
 	if game_over == false:
-		if event is InputEventMouseButton:
-			if event.button_index == MOUSE_BUTTON_LEFT and event.pressed:
-				if game_running == false:
-					start_game()
-				else:
-					if $YellowFlappy.flying:
-						$YellowFlappy.flap()
-						
+		if event.is_action_pressed("Flap"):
+			if game_running == false:
+				start_game()
+			else:
+				if $YellowFlappy.flying:
+					$YellowFlappy.flap()
+	elif game_over == true:
+		if event is InputEventKey and event.is_action_pressed("Flap"):
+			new_game()
+
+
 func start_game():
 	print("start_game called")
 	game_running = true
@@ -58,6 +63,7 @@ func start_game():
 	$YellowFlappy.flap()
 	$PipeTimer.start() #Initial Pipe Timer
 	$Ground/Parallax2D.autoscroll = Vector2(-SCROLL_SPEED * 60, 0)
+	$CanvasLayer/ScoreCounter.show() 
 	
 func _process(delta):
 	if game_running:
@@ -108,7 +114,10 @@ func stop_game():
 	$PipeTimer.stop()
 	$YellowFlappy.flying = false
 	$GameOver.show()
+	$Background.process_mode = Node.PROCESS_MODE_DISABLED
 	$Ground/Parallax2D.autoscroll = Vector2(0, 0)
+	$CanvasLayer/ScoreCounter.hide() 
+	
 func bird_hit():
 	$YellowFlappy.falling = true
 	stop_game()

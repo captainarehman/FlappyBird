@@ -16,47 +16,56 @@ scale = Vector2(1.31, 1.27)
 scale = Vector2(0.99999994, 0.99999994)
 texture = ExtResource("1_sn1xx")
 
+[node name="UpperClouds" type="Parallax2D" parent="." unique_id=599034475]
+z_as_relative = false
+scale = Vector2(0.99999994, 0.99999994)
+repeat_size = Vector2(287, 0)
+autoscroll = Vector2(-5, 0)
+repeat_times = 3
+
+[node name="UpperCloudsLayer" type="Sprite2D" parent="UpperClouds" unique_id=2025220835]
+z_index = -1
+texture = ExtResource("6_b4xn0")
+
 [node name="Clouds" type="Parallax2D" parent="." unique_id=777343876]
-scroll_scale = Vector2(0.1, 0.1)
-repeat_size = Vector2(376, 0)
+z_as_relative = false
+repeat_size = Vector2(285, 0)
+autoscroll = Vector2(-8, 0)
+repeat_times = 3
 
 [node name="CloudsLayer" type="Sprite2D" parent="Clouds" unique_id=1893183535]
 z_index = -1
 z_as_relative = false
 texture = ExtResource("5_wi0l6")
 
-[node name="UpperClouds" type="Parallax2D" parent="." unique_id=599034475]
-z_index = 1
-scroll_scale = Vector2(0.05, 0.05)
-repeat_size = Vector2(376, 0)
-
-[node name="UpperCloudsLayer" type="Sprite2D" parent="UpperClouds" unique_id=2025220835]
-z_index = -1
-texture = ExtResource("6_b4xn0")
-
 [node name="GhostCities" type="Parallax2D" parent="." unique_id=1572259924]
-z_index = 2
+visible = false
+z_as_relative = false
 scale = Vector2(0.99999994, 0.99999994)
-scroll_scale = Vector2(0.15, 0.15)
-repeat_size = Vector2(376, 0)
+repeat_size = Vector2(287, 0)
+autoscroll = Vector2(-12, 0)
+repeat_times = 3
 
 [node name="GhostCitiesLayer" type="Sprite2D" parent="GhostCities" unique_id=807521192]
 texture = ExtResource("4_kopta")
 
 [node name="Cities" type="Parallax2D" parent="." unique_id=2071871099]
-z_index = 2
+z_as_relative = false
 scale = Vector2(0.99999994, 0.99999994)
-scroll_scale = Vector2(0.15, 0.15)
-repeat_size = Vector2(376, 0)
+repeat_size = Vector2(287, 0)
+autoscroll = Vector2(-15, 0)
+repeat_times = 3
 
 [node name="CitiesLayer" type="Sprite2D" parent="Cities" unique_id=1793757872]
 texture = ExtResource("3_42s4r")
 
 [node name="Grass" type="Parallax2D" parent="." unique_id=2126744346]
-z_index = 2
+visible = false
+z_as_relative = false
 scale = Vector2(0.99999994, 0.99999994)
-scroll_scale = Vector2(0.2, 0.2)
-repeat_size = Vector2(376, 0)
+repeat_size = Vector2(287, 0)
+autoscroll = Vector2(-15, 0)
+repeat_times = 3
 
 [node name="GrassLayer" type="Sprite2D" parent="Grass" unique_id=932450427]
 texture = ExtResource("2_rymcx")
