@@ -27,10 +27,6 @@ animations = [{
 "speed": 5.0
 }]
 
-[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_s7wsd"]
-radius = 12.905146
-height = 41.947666
-
 [node name="YellowFlappy" type="CharacterBody2D" unique_id=467361504]
 script = ExtResource("1_sk87s")
 
@@ -38,10 +34,6 @@ script = ExtResource("1_sk87s")
 scale = Vector2(1.2, 1.2)
 sprite_frames = SubResource("SpriteFrames_s7wsd")
 animation = &"YellowMoving"
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=73792993]
-rotation = 4.7000976
-shape = SubResource("CapsuleShape2D_s7wsd")
 
 [node name="flap" type="AudioStreamPlayer" parent="." unique_id=2114944463]
 stream = ExtResource("5_i4o22")
@@ -64,3 +56,8 @@ volume_db = -10.0
 
 [node name="OnGroundHit" type="AudioStreamPlayer" parent="." unique_id=1012712734]
 stream = ExtResource("9_2bvxc")
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="." unique_id=151304970]
+position = Vector2(0, -14.445)
+scale = Vector2(0.5, 0.5)
+polygon = PackedVector2Array(2, 0.8899994, 16, 0.8899994, 16, 4.8899994, 22, 4.8899994, 22, 10.889999, 26, 10.889999, 26, 14.889999, 32, 14.889999, 32, 28.89, 36, 28.89, 40, 32.89, 40, 38.89, 36, 48.89, 30, 54.89, 8, 56.89, -18, 56.89, -36, 52.89, -40, 46.89, -40, 32.89, -36, 18.89, -26, 10.889999, -20, 4.8899994, -12, 0.8899994, 0, 0.8899994)
