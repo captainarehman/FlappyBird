@@ -9,6 +9,7 @@ const MEDAL_SCORES : Array[int] = [10, 20, 30, 40]
 @onready var best_counter = $TextureAll/ScoreBoard/BestScore
 @onready var medal = $TextureAll/ScoreBoard/Medal
 
+
 func show_results(score: int):
 	var best : int = load_best()
 	if score > best:

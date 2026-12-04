@@ -70,7 +70,7 @@ alignment = 2
 
 [node name="Medal" type="Sprite2D" parent="TextureAll/ScoreBoard" unique_id=1316069608]
 visibility_layer = 3
-position = Vector2(-32, 4.5)
+position = Vector2(-32, 3)
 
 [connection signal="pressed" from="RestartButton" to="." method="_on_restart_button_pressed"]
 [connection signal="pressed" from="RestartButton" to="TextureAll/GameOver" method="_on_restart_button_pressed"]

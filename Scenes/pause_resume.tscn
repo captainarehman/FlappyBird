@@ -6,6 +6,14 @@
 [ext_resource type="Texture2D" uid="uid://dxtpgnk8tf1er" path="res://Assets/Game Assets/Other Elements/Resume-Button1.png" id="4_fhnea"]
 [ext_resource type="Texture2D" uid="uid://c263vv41nsvdq" path="res://Assets/Game Assets/Other Elements/Resume-Button2.png" id="5_u5l5w"]
 
+[sub_resource type="InputEventKey" id="InputEventKey_fuv6u"]
+device = -1
+keycode = 80
+unicode = 112
+
+[sub_resource type="Shortcut" id="Shortcut_3817r"]
+events = [SubResource("InputEventKey_fuv6u")]
+
 [node name="Pause_Resume" type="CanvasLayer" unique_id=1372429152]
 
 [node name="PauseButton" type="TextureButton" parent="." unique_id=1021217067]
@@ -16,6 +24,7 @@ offset_right = 125.0
 offset_bottom = 125.0
 scale = Vector2(3, 3)
 focus_mode = 0
+shortcut = SubResource("Shortcut_3817r")
 script = ExtResource("1_d2aer")
 pause_normal = ExtResource("2_tegif")
 pause_hover = ExtResource("3_fuv6u")

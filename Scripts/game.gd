@@ -36,8 +36,8 @@ func new_game():
 	$GameOver.hide()
 	$GameStart.show()
 	$Background.process_mode = Node.PROCESS_MODE_INHERIT
-	$CanvasLayer/ScoreCounter.set_score(score)
-	$CanvasLayer/ScoreCounter.hide()
+	$UpperScore/ScoreCounter.set_score(score)
+	$UpperScore/ScoreCounter.hide()
 	#Declarations Above
 	
 	for pipe in Pipes:
@@ -45,8 +45,8 @@ func new_game():
 	Pipes.clear()
 	#generate initial pipes
 	generate_pipes()
-	$YellowFlappy.reset()
-	$YellowFlappy.hide()
+	$Bird.reset()
+	$Bird.hide()
 	
 func _unhandled_input(event: InputEvent):
 	if game_over == false:
@@ -54,8 +54,8 @@ func _unhandled_input(event: InputEvent):
 			if game_running == false:
 				start_game()
 			else:
-				if $YellowFlappy.flying:
-					$YellowFlappy.flap()
+				if $Bird.flying:
+					$Bird.flap()
 	elif game_over == true:
 		if event is InputEventKey and event.is_action_pressed("Flap") and Time.get_ticks_msec() - died_at > 500:
 			new_game()
@@ -65,12 +65,12 @@ func start_game():
 	$Pause_Resume/PauseButton.show()
 	$GameStart.hide()
 	game_running = true
-	$YellowFlappy.flying = true
-	$YellowFlappy.show()
-	$YellowFlappy.flap()
+	$Bird.flying = true
+	$Bird.show()
+	$Bird.flap()
 	$PipeTimer.start() #Initial Pipe Timer
 	$Ground/Parallax2D.autoscroll = Vector2(-SCROLL_SPEED * 60, 0)
-	$CanvasLayer/ScoreCounter.show() 
+	$UpperScore/ScoreCounter.show() 
 	
 func _process(delta):
 	if game_running:
@@ -103,14 +103,15 @@ func generate_pipes():
 
 func scored():
 	score += 1
-	$YellowFlappy/Score.play()
-	$CanvasLayer/ScoreCounter.set_score(score)
+	$Bird/Score.play()
+	$UpperScore/ScoreCounter.set_score(score)
 	
 #Checks if the bird goes up
 func check_top():
-	if $YellowFlappy.position.y < TOP_LIMIT:
+	if $Bird.position.y < TOP_LIMIT:
 		$PipeTimer.stop()
-		$YellowFlappy.falling = true
+		$Bird.falling = true
+		$Bird/OnGroundHit.play()
 		stop_game()
 		game_running = false
 		game_over = true
@@ -123,27 +124,27 @@ func stop_game():
 	game_running = false
 	game_over = true
 	$PipeTimer.stop()
-	$YellowFlappy.flying = false
-	$YellowFlappy/die.play()
+	$Bird.flying = false
+	$Bird/die.play()
 	$GameOver.show_results(score)
 	$GameOver.show()
 	$Background.process_mode = Node.PROCESS_MODE_DISABLED
 	$Ground/Parallax2D.autoscroll = Vector2(0, 0)
-	$CanvasLayer/ScoreCounter.hide() 
+	$UpperScore/ScoreCounter.hide() 
 	died_at = Time.get_ticks_msec()
 	
 func bird_hit():
 	if game_over:
 		return
-	$YellowFlappy/HitPipes.play()
-	$YellowFlappy.falling = true
+	$Bird/HitPipes.play()
+	$Bird.falling = true
 	stop_game()
 
 func _on_ground_hit():
 	if game_over:
 		return
-	$YellowFlappy.falling = false
-	$YellowFlappy/OnGroundHit.play()
+	$Bird.falling = false
+	$Bird/OnGroundHit.play()
 	stop_game()
 
 

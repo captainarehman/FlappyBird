@@ -27,7 +27,7 @@ animations = [{
 "speed": 5.0
 }]
 
-[node name="YellowFlappy" type="CharacterBody2D" unique_id=467361504]
+[node name="Bird" type="CharacterBody2D" unique_id=467361504]
 script = ExtResource("1_sk87s")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=990797604]
@@ -37,12 +37,13 @@ animation = &"YellowMoving"
 
 [node name="flap" type="AudioStreamPlayer" parent="." unique_id=2114944463]
 stream = ExtResource("5_i4o22")
-volume_db = -1.0
+volume_db = -2.0
 max_polyphony = 2
 bus = &"Flap"
 
 [node name="die" type="AudioStreamPlayer" parent="." unique_id=1561692691]
 stream = ExtResource("6_rko1x")
+volume_db = -2.0
 bus = &"Die"
 
 [node name="HitPipes" type="AudioStreamPlayer" parent="." unique_id=1987749158]
